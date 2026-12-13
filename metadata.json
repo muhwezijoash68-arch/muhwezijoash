@@ -1,0 +1,6 @@
+{
+  "name": "Joat Wix",
+  "description": "An interactive programming and website building school where learners subscribe, practice in a live code playground, pass quizzes, earn certificates, and join Q&A led by the school's instructor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
